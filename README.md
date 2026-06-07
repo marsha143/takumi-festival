@@ -180,7 +180,7 @@ Sistem ini membantu peserta dalam melakukan pendaftaran kompetisi, mengunggah bu
 ## Clone Repository
 
 ```bash
-git clone https://github.com/username/takumi-festival.git
+git clone https://github.com/marsha143/takumi-festival.git
 ```
 
 ## Masuk Ke Folder Project
