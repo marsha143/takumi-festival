@@ -312,6 +312,12 @@ https://github.com/marsha143/takumi-festival
 
 ---
 
+# Link PDF
+
+https://1drv.ms/b/c/8E4937544615618E/IQBlgReYEnCcR4kPEFGCcWIjAVGLzqOYBKfNf8gMEQhZtE8?e=fpnI1x
+
+---
+
 # Author
 
 Project UAS Pemrograman Web 2
