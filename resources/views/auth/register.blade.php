@@ -11,14 +11,15 @@
             <div class="hidden lg:flex flex-1 flex-col justify-center space-y-[32px] max-w-xl">
                 <div class="space-y-[8px]">
                     <span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-[12px] font-medium uppercase tracking-wider">
-                        Academic Excellence
+                        <span class="material-symbols-outlined text-[16px]">emoji_events</span>
+                        Takumi Festival 2024
                     </span>
                     <h1 class="text-[48px] font-bold leading-[56px] tracking-[-0.02em] text-primary">
-                        Join the Elite <br/>
+                        Bergabunglah <br/>
                         <span class="text-on-background">Takumi Circle.</span>
                     </h1>
                     <p class="text-[16px] leading-[24px] text-secondary max-w-md">
-                        Empowering the next generation of innovators through rigorous competition and collaborative learning.
+                        Mendorong generasi mendatang untuk menjadi inovator melalui kompetisi yang ketat dan pembelajaran kolaboratif.  
                     </p>
                 </div>
                 <div class="relative w-full aspect-square max-w-[400px]">
@@ -32,8 +33,8 @@
                             <span class="material-symbols-outlined">emoji_events</span>
                         </div>
                         <div>
-                            <p class="text-[12px] font-medium text-secondary">Active Competitions</p>
-                            <p class="text-[20px] font-semibold text-on-surface">12 New Challenges</p>
+                            <p class="text-[12px] font-medium text-secondary">Kompetisi Aktif</p>
+                            <p class="text-[20px] font-semibold text-on-surface">12 Perlombaan Baru</p>
                         </div>
                     </div>
                 </div>
@@ -45,15 +46,15 @@
                 {{-- Mobile Branding --}}
                 <div class="lg:hidden text-center mb-[16px]">
                     <h2 class="text-[24px] font-semibold text-primary">Takumi Festival</h2>
-                    <p class="text-[14px] text-secondary">Participant Registration</p>
+                    <p class="text-[14px] text-secondary">Pendaftaran Peserta</p>
                 </div>
 
                 <div class="bg-surface-container-lowest p-[32px] md:p-12 rounded-[24px] shadow-sm border border-outline-variant/30 relative overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16"></div>
 
                     <header class="relative mb-[32px]">
-                        <h2 class="text-[32px] font-semibold leading-[40px] text-on-surface">Create Account</h2>
-                        <p class="text-[14px] text-secondary mt-1">Please fill in your details to register as a participant.</p>
+                        <h2 class="text-[32px] font-semibold leading-[40px] text-on-surface">Buat Akun</h2>
+                        <p class="text-[14px] text-secondary mt-1">Silakan isi detail Anda untuk mendaftar sebagai peserta.</p>
                     </header>
 
                     <form action="{{ route('register.store') }}" method="POST" class="space-y-[16px] relative">
@@ -61,7 +62,7 @@
 
                         {{-- Full Name --}}
                         <div class="space-y-1">
-                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="name">Full Name</label>
+                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="name">Nama Lengkap</label>
                             <div class="relative group">
                                 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">person</span>
                                 <input class="w-full pl-10 pr-4 py-3 bg-surface border rounded-lg text-[14px] focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline-variant {{ $errors->has('name') ? 'border-error' : 'border-outline-variant' }}"
@@ -90,7 +91,7 @@
                                 @enderror
                             </div>
                             <div class="space-y-1">
-                                <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="phone">Phone Number</label>
+                                <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="phone">Nomor Telepon</label>
                                 <div class="relative group">
                                     <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">call</span>
                                     <input class="w-full pl-10 pr-4 py-3 bg-surface border rounded-lg text-[14px] focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline-variant {{ $errors->has('phone') ? 'border-error' : 'border-outline-variant' }}"
@@ -106,7 +107,7 @@
 
                         {{-- Institution --}}
                         <div class="space-y-1">
-                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="institution">Institution / University</label>
+                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="institution">Institusi / Universitas</label>
                             <div class="relative group">
                                 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">school</span>
                                 <input class="w-full pl-10 pr-4 py-3 bg-surface border rounded-lg text-[14px] focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline-variant {{ $errors->has('institution') ? 'border-error' : 'border-outline-variant' }}"
@@ -121,7 +122,7 @@
 
                         {{-- Password --}}
                         <div class="space-y-1">
-                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password">Password</label>
+                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password">Kata Sandi</label>
                             <div class="relative group">
                                 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">lock</span>
                                 <input class="w-full pl-10 pr-12 py-3 bg-surface border rounded-lg text-[14px] focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline-variant {{ $errors->has('password') ? 'border-error' : 'border-outline-variant' }}"
@@ -138,7 +139,7 @@
 
                         {{-- Confirm Password --}}
                         <div class="space-y-1">
-                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password_confirmation">Confirm Password</label>
+                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password_confirmation">Konfirmasi Kata Sandi</label>
                             <div class="relative group">
                                 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">verified_user</span>
                                 <input class="w-full pl-10 pr-4 py-3 bg-surface border border-outline-variant rounded-lg text-[14px] focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-outline-variant"
@@ -152,24 +153,25 @@
                             <input class="mt-1 rounded border-outline-variant text-primary focus:ring-primary cursor-pointer"
                                 id="terms" type="checkbox" required/>
                             <label class="text-[14px] text-secondary leading-tight cursor-pointer" for="terms">
-                                I agree to the
-                                <a class="text-primary hover:underline font-medium" href="#">Terms of Service</a>
+                                Saya setuju dengan
+                                <a class="text-primary hover:underline font-medium" href="#">Syarat dan Ketentuan</a>
                                 and
-                                <a class="text-primary hover:underline font-medium" href="#">Privacy Policy</a>.
+                                <a class="text-primary hover:underline font-medium" href="#">Kebijakan Privasi</a>.
                             </label>
                         </div>
 
                         {{-- Submit --}}
                         <button class="w-full bg-primary hover:bg-primary-container text-on-primary text-[18px] font-semibold py-4 rounded-xl shadow-lg transition-all duration-300 active:scale-[0.98] mt-4 flex items-center justify-center gap-2 group" type="submit">
-                            Register
+                                Daftar
+                                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
                             <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
                         </button>
                     </form>
 
                     <div class="mt-[32px] pt-[16px] border-t border-outline-variant/30 text-center">
                         <p class="text-[14px] text-secondary">
-                            Already have an account?
-                            <a class="text-primary font-bold hover:underline" href="{{ route('login') }}">Login here</a>
+                            Sudah punya akun?
+                            <a class="text-primary font-bold hover:underline" href="{{ route('login') }}">Login di sini</a>
                         </p>
                     </div>
                 </div>

@@ -24,6 +24,8 @@ Sistem ini membantu peserta dalam melakukan pendaftaran kompetisi, mengunggah bu
 * Lihat Kompetisi
 * Edit Kompetisi
 * Hapus Kompetisi
+* Lihat Data Kompetisi
+* Detail Kompetisi
 
 ---
 
@@ -88,7 +90,6 @@ Sistem ini membantu peserta dalam melakukan pendaftaran kompetisi, mengunggah bu
 * Melakukan Pendaftaran Kompetisi
 * Upload Bukti Pembayaran
 * Melihat Status Verifikasi
-
 
 ---
 
@@ -276,16 +277,38 @@ admin@takumi.test
 ```
 
 Password
-admin123
 
+```
+admin123
+```
 
 ## Participant
 
-Daftar akun baru melalui halaman Register atau gunakan data seeder jika tersedia.
+Email
+
+```
+peserta0001@takumi.test
+```
+
+Password
+
+```
+password
+```
+
+> Format email seeder: `peserta0001@takumi.test` hingga `peserta0250@takumi.test`
+> Semua akun peserta seeder menggunakan password yang sama: `password`
+>
+> Distribusi kompetisi:
+> - Coswalk → peserta0001 – peserta0100
+> - Nihonggo Shiken → peserta0101 – peserta0170
+> - Karauke → peserta0171 – peserta0250
+
+---
 
 # Repository
 
-https://github.com/username/takumi-festival
+https://github.com/marsha143/takumi-festival
 
 ---
 

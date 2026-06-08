@@ -13,7 +13,7 @@
                         <span class="material-symbols-outlined">search</span>
                     </button>
                     <input type="text" name="search" value="{{ request('search') }}"
-                        placeholder="Search competition name..."
+                        placeholder="Cari nama kompetisi..."
                         class="w-full bg-surface-container-low border border-outline-variant rounded-xl pl-10 pr-4 py-3 text-body-md focus:ring-2 focus:ring-primary focus:outline-none" />
                 </div>
 
@@ -26,7 +26,7 @@
                 <button type="button"
                     class="shrink-0 flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-label-md hover:opacity-90 transition-all">
                     <span class="material-symbols-outlined">download</span>
-                    <span>Export List</span>
+                    <span>Export Data</span>
                 </button>
 
             </div>
@@ -58,8 +58,8 @@
                             Reset
                         </a>
                         <button type="submit"
-                            class="flex-1 bg-primary text-on-primary py-2.5 rounded-lg font-label-md hover:shadow-md transition-all">
-                            Apply Filter
+                            class="flex-1 bg-primary text-on-primary py-1 rounded-lg font-label-md hover:shadow-md transition-all">
+                            Terapkan Filter
                         </button>
                     </div>
 
@@ -75,12 +75,12 @@
                         <tr class="bg-surface-container-low border-b border-outline-variant">
                             <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">No</th>
                             <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">ID</th>
-                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Name</th>
-                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Location</th>
-                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Quota</th>
-                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider text-center">Deadline</th>
+                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Nama</th>
+                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Lokasi</th>
+                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider">Kuota</th>
+                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider text-center">Batas Pendaftaran</th>
                             <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider text-center">Status</th>
-                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider text-right">Actions</th>
+                            <th class="px-6 py-4 font-label-md text-label-md text-secondary uppercase tracking-wider text-right">Aksi</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-outline-variant">
@@ -159,8 +159,8 @@
             {{-- Pagination --}}
             <div class="px-6 py-4 bg-surface-container-low border-t border-outline-variant flex items-center justify-between">
                 <p class="text-label-md text-secondary">
-                    Showing {{ $competitions->firstItem() ?? 0 }}–{{ $competitions->lastItem() ?? 0 }}
-                    of {{ $competitions->total() }} competitions
+                    Menampilkan {{ $competitions->firstItem() ?? 0 }}–{{ $competitions->lastItem() ?? 0 }}
+                    dari {{ $competitions->total() }} kompetisi
                 </p>
                 <div>
                     {{ $competitions->links() }}

@@ -6,39 +6,33 @@
             </div>
             <div>
                 <h1 class="text-title-lg font-title-lg text-primary font-bold">Takumi Admin</h1>
-                <p class="text-label-md font-label-md text-secondary">Management Console</p>
             </div>
         </div>
         <nav class="flex-1 px-2 mt-4 space-y-1">
             <a class="flex items-center gap-3 bg-primary text-on-primary rounded-lg px-4 py-3 font-bold transition-all scale-98 active:scale-95 duration-150"
                 href="{{ route('admin.dashboard') }}">
                 <span class="material-symbols-outlined" data-icon="analytics">analytics</span>
-                <span class="font-label-md text-label-md">Admin Dashboard</span>
+                <span class="font-label-md text-label-md">Dasbor Admin</span>
             </a>
             <a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-highest transition-all rounded-lg"
                 href="{{ route('admin.competitions.index') }}">
                 <span class="material-symbols-outlined" data-icon="edit_calendar">edit_calendar</span>
-                <span class="font-label-md text-label-md">Manage Competitions</span>
+                <span class="font-label-md text-label-md">Manajemen Event</span>
             </a>
             <a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-highest transition-all rounded-lg"
                 href="{{ route('admin.participants.index') }}">
                 <span class="material-symbols-outlined" data-icon="group_add">group_add</span>
-                <span class="font-label-md text-label-md">Verify Participants</span>
+                <span class="font-label-md text-label-md">Verifikasi Peserta</span>
             </a>
             <a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-highest transition-all rounded-lg"
                 href="{{ route('admin.payment-settings.index') }}">
                 <span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
-                <span class="font-label-md text-label-md">Payment</span>
+                <span class="font-label-md text-label-md">Pengaturan Pembayaran</span>
             </a>
             <a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-highest transition-all rounded-lg"
                 href="#">
                 <span class="material-symbols-outlined" data-icon="assessment">assessment</span>
-                <span class="font-label-md text-label-md">System Reports</span>
-            </a>
-            <a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 hover:bg-surface-container-highest transition-all rounded-lg"
-                href="#">
-                <span class="material-symbols-outlined" data-icon="admin_panel_settings">admin_panel_settings</span>
-                <span class="font-label-md text-label-md">User Roles</span>
+                <span class="font-label-md text-label-md">Laporan Sistem</span>
             </a>
             <form action="{{ route('logout') }}" method="POST">
                 @csrf

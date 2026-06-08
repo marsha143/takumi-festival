@@ -15,17 +15,17 @@
             <div class="flex justify-between items-center mb-8">
                 <div>
                     <h1 class="text-3xl font-bold text-primary">
-                        {{ isset($competition) ? 'Edit Competition' : 'Create Competition' }}
+                        {{ isset($competition) ? 'Edit Competition' : 'Buat Kompetisi' }}
                     </h1>
-                    <p class="text-gray-500">Configure competition information</p>
+                    <p class="text-gray-500">Konfigurasi informasi kompetisi</p>
                 </div>
                 <div class="flex gap-3">
                     <a href="{{ route('admin.competitions.index') }}"
                         class="px-6 py-2 border rounded-lg hover:bg-gray-100">
-                        Cancel
+                        Kembali
                     </a>
                     <button type="submit" class="px-6 py-2 bg-primary text-white rounded-lg hover:opacity-90">
-                        {{ isset($competition) ? 'Update Competition' : 'Save Competition' }}
+                        {{ isset($competition) ? 'Update Competition' : 'Simpan Kompetisi' }}
                     </button>
                 </div>
             </div>
@@ -37,11 +37,11 @@
 
                     {{-- General Information --}}
                     <div class="bg-white rounded-xl shadow p-6">
-                        <h3 class="font-semibold text-lg mb-5">General Information</h3>
+                        <h3 class="font-semibold text-lg mb-5">Informasi Umum</h3>
                         <div class="space-y-5">
 
                             <div>
-                                <label class="block mb-2">Competition Name</label>
+                                <label class="block mb-2">Nama Kompetisi</label>
                                 <input type="text" name="name" value="{{ old('name', $competition->name ?? '') }}"
                                     class="w-full border rounded-lg p-3 @error('name') border-red-500 @enderror">
                                 @error('name')
@@ -51,7 +51,7 @@
 
                             <div class="grid md:grid-cols-2 gap-5">
                                 <div>
-                                    <label class="block mb-2">Competition ID</label>
+                                    <label class="block mb-2">ID Kompetisi</label>
                                     <input type="text" name="id_competition"
                                         value="{{ old('id_competition', $competition->id_competition ?? '') }}"
                                         placeholder="e.g. T261"
@@ -62,7 +62,7 @@
                                 </div>
 
                                 <div>
-                                    <label class="block mb-2">Location</label>
+                                    <label class="block mb-2">Lokasi</label>
                                     <input type="text" name="location"
                                         value="{{ old('location', $competition->location ?? '') }}"
                                         class="w-full border rounded-lg p-3 @error('location') border-red-500 @enderror">
@@ -73,7 +73,7 @@
                             </div>
 
                             <div>
-                                <label class="block mb-2">Description</label>
+                                <label class="block mb-2">Deskripsi</label>
                                 <textarea name="description" rows="6"
                                     class="w-full border rounded-lg p-3 @error('description') border-red-500 @enderror">{{ old('description', $competition->description ?? '') }}</textarea>
                                 @error('description')
@@ -90,7 +90,7 @@
                         <div class="grid md:grid-cols-2 gap-5">
 
                             <div>
-                                <label class="block mb-2">Registration Fee (Rp)</label>
+                                <label class="block mb-2">Biaya Pendaftaran (Rp)</label>
                                 <input type="number" name="registration_fee" min="0" step="0.01"
                                     value="{{ old('registration_fee', $competition->registration_fee ?? '') }}"
                                     class="w-full border rounded-lg p-3 @error('registration_fee') border-red-500 @enderror">
@@ -100,7 +100,7 @@
                             </div>
 
                             <div>
-                                <label class="block mb-2">Participant Quota</label>
+                                <label class="block mb-2">Kuota Peserta</label>
                                 <input type="number" name="quota" min="1"
                                     value="{{ old('quota', $competition->quota ?? '') }}"
                                     class="w-full border rounded-lg p-3 @error('quota') border-red-500 @enderror">
@@ -119,11 +119,11 @@
 
                     {{-- Publish --}}
                     <div class="bg-white rounded-xl shadow p-6">
-                        <h3 class="font-semibold text-lg mb-5">Publish</h3>
+                        <h3 class="font-semibold text-lg mb-5">Publikasi</h3>
                         <div class="space-y-4">
 
                             <div>
-                                <label class="block mb-2">Start Date</label>
+                                <label class="block mb-2">Tanggal Mulai Perlombaan</label>
                                 <input type="date" name="start_date"
                                     value="{{ old('start_date', $competition->start_date ?? '') }}"
                                     class="w-full border rounded-lg p-3 @error('start_date') border-red-500 @enderror">
@@ -133,7 +133,7 @@
                             </div>
 
                             <div>
-                                <label class="block mb-2">Registration Deadline</label>
+                                <label class="block mb-2">Batas Waktu Pendaftaran</label>
                                 <input type="date" name="registration_deadline"
                                     value="{{ old('registration_deadline', $competition->registration_deadline ?? '') }}"
                                     class="w-full border rounded-lg p-3 @error('registration_deadline') border-red-500 @enderror">
@@ -148,11 +148,11 @@
                                     class="w-full border rounded-lg p-3 @error('status') border-red-500 @enderror">
                                     <option value="active"
                                         {{ old('status', $competition->status ?? 'active') == 'active' ? 'selected' : '' }}>
-                                        Active
+                                        Aktif
                                     </option>
                                     <option value="inactive"
                                         {{ old('status', $competition->status ?? '') == 'inactive' ? 'selected' : '' }}>
-                                        Inactive
+                                        Tidak Aktif
                                     </option>
                                 </select>
                                 @error('status')

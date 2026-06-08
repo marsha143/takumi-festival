@@ -16,13 +16,13 @@
                     @if($competition->registration_fee == 0)
                         Free Entry
                     @else
-                        Fee: Rp {{ number_format($competition->registration_fee, 0, ',', '.') }}
+                        Biaya Pendaftaran: Rp {{ number_format($competition->registration_fee, 0, ',', '.') }}
                     @endif
                 </p>
             </div>
             <a href="{{ route('participant.competitions.index') }}"
                 class="px-4 py-2 border border-outline-variant rounded-lg font-label-md text-label-md text-secondary hover:bg-surface-container-low transition-colors">
-                Cancel
+                Kembali
             </a>
         </div>
 
@@ -50,13 +50,13 @@
                     <div class="p-2 rounded-lg bg-primary-fixed text-on-primary-fixed-variant">
                         <span class="material-symbols-outlined">person</span>
                     </div>
-                    <h3 class="font-title-lg text-title-lg">Personal Information</h3>
+                    <h3 class="font-title-lg text-title-lg">Informasi Pribadi</h3>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
 
                     <div class="flex flex-col gap-2">
-                        <label class="font-label-md text-label-md text-secondary">Full Name</label>
+                        <label class="font-label-md text-label-md text-secondary">Nama Lengkap</label>
                         <input type="text" name="full_name"
                             value="{{ old('full_name', $participant->full_name ?? '') }}"
                             placeholder="e.g. John Doe"
@@ -70,7 +70,7 @@
                         <label class="font-label-md text-label-md text-secondary">NIM / NIS</label>
                         <input type="text" name="nim"
                             value="{{ old('nim', $participant->nim ?? '') }}"
-                            placeholder="Institution registration number"
+                            placeholder="Nomor pendaftaran institusi"
                             class="px-4 py-3 bg-white border border-outline-variant rounded-lg text-body-md font-body-md transition-all @error('nim') border-red-500 @enderror">
                         @error('nim')
                             <p class="text-red-500 text-sm">{{ $message }}</p>
@@ -78,7 +78,7 @@
                     </div>
 
                     <div class="flex flex-col gap-2">
-                        <label class="font-label-md text-label-md text-secondary">Phone Number</label>
+                        <label class="font-label-md text-label-md text-secondary">Nomor Telepon</label>
                         <div class="relative">
                             <span class="material-symbols-outlined absolute left-3 top-3 text-outline text-[20px]">phone</span>
                             <input type="tel" name="phone"
@@ -92,10 +92,10 @@
                     </div>
 
                     <div class="flex flex-col gap-2">
-                        <label class="font-label-md text-label-md text-secondary">Institution</label>
+                        <label class="font-label-md text-label-md text-secondary">Institusi</label>
                         <input type="text" name="institution"
                             value="{{ old('institution', $participant->institution ?? '') }}"
-                            placeholder="School / University name"
+                            placeholder="Nama Sekolah / Universitas"
                             class="px-4 py-3 bg-white border border-outline-variant rounded-lg text-body-md font-body-md transition-all @error('institution') border-red-500 @enderror">
                         @error('institution')
                             <p class="text-red-500 text-sm">{{ $message }}</p>
@@ -103,9 +103,9 @@
                     </div>
 
                     <div class="flex flex-col gap-2 md:col-span-2">
-                        <label class="font-label-md text-label-md text-secondary">Full Address</label>
+                        <label class="font-label-md text-label-md text-secondary">Alamat Lengkap</label>
                         <textarea name="address" rows="2"
-                            placeholder="Street name, house number, etc."
+                            placeholder="Nama jalan, nomor rumah, dll."
                             class="px-4 py-3 bg-white border border-outline-variant rounded-lg text-body-md font-body-md transition-all @error('address') border-red-500 @enderror">{{ old('address', $participant->address ?? '') }}</textarea>
                         @error('address')
                             <p class="text-red-500 text-sm">{{ $message }}</p>
@@ -120,11 +120,11 @@
             <div class="flex items-center justify-between pt-6">
                 <a href="{{ route('participant.competitions.index') }}"
                     class="px-8 py-3 rounded-xl border border-outline text-secondary font-label-md text-label-md hover:bg-surface-container-high transition-all active:scale-95">
-                    Cancel
+                    Kembali
                 </a>
                 <button type="submit"
                     class="px-8 py-3 rounded-xl bg-primary text-white font-label-md text-label-md hover:bg-primary-container transition-all shadow-md active:scale-95 flex items-center gap-2">
-                    <span>Submit Registration</span>
+                    <span>Daftar</span>
                     <span class="material-symbols-outlined">arrow_forward</span>
                 </button>
             </div>

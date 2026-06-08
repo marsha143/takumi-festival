@@ -23,11 +23,11 @@
                     <span class="text-[24px] font-semibold text-primary tracking-tight">Takumi Festival</span>
                 </div>
                 <h1 class="text-[48px] font-bold leading-[56px] tracking-[-0.02em] text-on-background">
-                    Ignite Your <br/>
-                    <span class="text-primary">Academic Journey</span>
+                    Segera Daftar <br/>
+                    <span class="text-primary">Perlombaan Budaya Jepang</span>
                 </h1>
                 <p class="text-[16px] leading-[24px] text-on-surface-variant max-w-[440px]">
-                    Join the elite circle of innovators. Access your dashboard to manage registrations, track progress, and showcase your skills to the world.
+                    Bergabunglah dengan ribuan peserta lainnya dalam kompetisi akademik terbesar tahun ini. Daftar sekarang dan tunjukkan kemampuan terbaikmu!
                 </p>
             </div>
             <div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-sm border border-outline-variant">
@@ -35,8 +35,8 @@
                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZfwMk5IF-jjpi-wLLKtpB0aEAnooLWbmfaPoIj3QroXKFBnGQQm7rphIYTRJiTqPB3d16yktpYO1X5Y-VWIl-OzpUnsc9hht-aPNsi4U9EBtH9rO6u49o3Q3nBdFebrVd0h9ToIYENsBPftN-9RwckY-MsaYcH_SJKIgXkAzY09nP4pvvncNicOWq5V4m8-GObJ5eiR08fRadNxPhISbkMG-Hp3fmgMsv_skZ57VtRVTDQblR9jGKvAztVgz0SHhPfyV9SLHCMKU"/>
                 <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
                 <div class="absolute bottom-6 left-6 text-white">
-                    <p class="text-[12px] font-medium uppercase tracking-widest opacity-80">Next Competition</p>
-                    <p class="text-[20px] font-semibold">Robotics Innovation 2024</p>
+                    <p class="text-[12px] font-medium uppercase tracking-widest opacity-80">Takumi Festival 2024</p>
+                    <p class="text-[20px] font-semibold">Perlombaan Budaya Jepang</p>
                 </div>
             </div>
         </section>
@@ -54,8 +54,8 @@
                 </div>
 
                 <header class="space-y-[8px]">
-                    <h2 class="text-[24px] font-semibold text-on-surface">Participant Login</h2>
-                    <p class="text-[14px] text-on-surface-variant">Enter your credentials to access the portal.</p>
+                    <h2 class="text-[24px] font-semibold text-on-surface">Login</h2>
+                    <p class="text-[14px] text-on-surface-variant">Masuk ke akun Anda untuk melanjutkan</p>
                 </header>
 
                 {{-- Session Status --}}
@@ -90,8 +90,8 @@
                     {{-- Password --}}
                     <div class="space-y-1.5">
                         <div class="flex justify-between items-center px-1">
-                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password">Password</label>
-                            <a class="text-[12px] font-medium text-primary hover:underline" href="#">Forgot password?</a>
+                            <label class="text-[12px] font-medium tracking-[0.05em] text-on-surface-variant" for="password">Kata Sandi</label>
+                            <a class="text-[12px] font-medium text-primary hover:underline" href="#">Lupa kata sandi?</a>
                         </div>
                         <div class="relative">
                             <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">lock</span>
@@ -114,7 +114,7 @@
                     <div class="flex items-center space-x-2 px-1">
                         <input class="w-4 h-4 text-primary border-outline-variant rounded focus:ring-primary"
                                id="remember" name="remember" type="checkbox"/>
-                        <label class="text-[14px] text-on-surface-variant cursor-pointer" for="remember">Remember Me</label>
+                        <label class="text-[14px] text-on-surface-variant cursor-pointer" for="remember">Ingat Saya</label>
                     </div>
 
                     {{-- Submit --}}
@@ -127,8 +127,8 @@
                 {{-- Register Link --}}
                 <div class="pt-[16px] border-t border-outline-variant text-center">
                     <p class="text-[14px] text-on-surface-variant">
-                        Don't have an account?
-                        <a class="text-primary font-bold hover:underline" href="{{ route('register') }}">Register now</a>
+                        Belum punya akun?
+                        <a class="text-primary font-bold hover:underline" href="{{ route('register') }}">Daftar sekarang</a>
                     </p>
                 </div>
 

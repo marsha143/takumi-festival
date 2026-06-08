@@ -7,9 +7,9 @@
 
     {{-- Page Header --}}
     <div class="flex flex-col space-y-2">
-        <h2 class="font-headline-lg text-headline-lg text-on-background">Payment Confirmation</h2>
+        <h2 class="font-headline-lg text-headline-lg text-on-background">Konfirmasi Pembayaran</h2>
         <p class="font-body-lg text-body-lg text-secondary">
-            Please complete your registration by submitting the proof of payment below.
+            Silakan lengkapi pendaftaran Anda dengan mengirimkan bukti pembayaran di bawah ini.
         </p>
     </div>
 
@@ -31,13 +31,13 @@
                 <div class="p-stack-md border-b border-outline-variant/30 bg-primary/5">
                     <h3 class="font-title-lg text-title-lg text-primary flex items-center">
                         <span class="material-symbols-outlined mr-2">receipt_long</span>
-                        Transaction Summary
+                        Ringkasan Transaksi
                     </h3>
                 </div>
                 <div class="p-stack-lg space-y-6">
                     <div class="flex justify-between items-start">
                         <div>
-                            <p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Competition No</p>
+                            <p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Nomor Kompetisi</p>
 <p class="font-title-lg text-title-lg text-on-surface">#{{ $registration->competition_number }}</p>
                         </div>
                         <span class="
@@ -58,18 +58,18 @@
 
                     <div class="space-y-4">
                         <div>
-                            <p class="font-label-md text-label-md text-secondary">Name</p>
+                            <p class="font-label-md text-label-md text-secondary">Nama</p>
                             <p class="font-body-lg text-body-lg font-medium">{{ $registration->user->name }}</p>
                         </div>
                         <div>
-                            <p class="font-label-md text-label-md text-secondary">Competition Name</p>
+                            <p class="font-label-md text-label-md text-secondary">Nama Kompetisi</p>
                             <p class="font-body-lg text-body-lg font-medium">{{ $registration->competition->name }}</p>
                         </div>
                     </div>
 
                     <div class="pt-6 border-t border-dashed border-outline-variant">
                         <div class="flex justify-between items-center">
-                            <p class="font-title-lg text-title-lg text-on-surface">Total Payment</p>
+                            <p class="font-title-lg text-title-lg text-on-surface">Total Pembayaran</p>
                             <p class="text-3xl font-bold text-primary tracking-tight">
 Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }}
                             </p>
@@ -82,7 +82,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
             <div class="bg-surface-container-low p-stack-lg rounded-xl border border-outline-variant/30">
                 <h4 class="font-label-md text-label-md text-on-surface font-bold mb-4 flex items-center">
                     <span class="material-symbols-outlined mr-2 text-primary">account_balance</span>
-                    Transfer Destination
+                    Tujuan Transfer
                 </h4>
                 <div class="space-y-2">
                     <p class="font-body-md text-body-md text-secondary">Bank Central Asia (BCA)</p>
@@ -131,7 +131,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
 
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
                             <div class="space-y-2">
-                                <label class="font-label-md text-label-md text-on-surface-variant">Sender Name</label>
+                                <label class="font-label-md text-label-md text-on-surface-variant">Nama Pengirim</label>
                                 <input
                                     type="text"
                                     name="sender_name"
@@ -141,7 +141,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                                 />
                             </div>
                             <div class="space-y-2">
-                                <label class="font-label-md text-label-md text-on-surface-variant">Bank Name</label>
+                                <label class="font-label-md text-label-md text-on-surface-variant">Nama Bank</label>
                                 <input
                                     type="text"
                                     name="bank_name"
@@ -156,7 +156,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
     {{-- Account No --}}
     <div class="space-y-2">
         <label class="font-label-md text-label-md text-on-surface-variant">
-            Account No
+            Nomor Rekening
         </label>
         <input
             type="text"
@@ -173,7 +173,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
     {{-- Amount --}}
     <div class="space-y-2">
         <label class="font-label-md text-label-md text-on-surface-variant">
-            Amount
+            Jumlah Transfer
         </label>
         <input
             type="number"
@@ -190,7 +190,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
 
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
                             <div class="space-y-2">
-                                <label class="font-label-md text-label-md text-on-surface-variant">Transfer Date</label>
+                                <label class="font-label-md text-label-md text-on-surface-variant">Tanggal Transfer</label>
                                 <input
                                     type="date"
                                     name="transfer_date"
@@ -199,7 +199,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                                 />
                             </div>
                             <div class="space-y-2">
-                                <label class="font-label-md text-label-md text-on-surface-variant">Transfer Time</label>
+                                <label class="font-label-md text-label-md text-on-surface-variant">Waktu Transfer</label>
                                 <input
                                     type="time"
                                     name="transfer_time"
@@ -211,7 +211,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
 
                         {{-- Upload Proof --}}
                         <div class="space-y-2">
-                            <label class="font-label-md text-label-md text-on-surface-variant">Upload Proof</label>
+                            <label class="font-label-md text-label-md text-on-surface-variant">Upload Bukti Transfer</label>
                             <div
                                 class="border-2 border-dashed border-outline-variant rounded-xl p-stack-lg flex flex-col items-center justify-center space-y-4 hover:border-primary/50 transition-colors cursor-pointer group @error('proof') border-error @enderror"
                                 id="drop-zone"
@@ -221,7 +221,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                                 </div>
                                 <div class="text-center">
                                     <p class="font-body-md text-body-md font-semibold" id="upload-label">
-                                        Click to upload or drag and drop
+                                        Klik atau seret file ke sini untuk mengunggah
                                     </p>
                                     <p class="font-label-md text-label-md text-secondary">SVG, PNG, JPG or PDF (max. 5MB)</p>
                                 </div>
@@ -237,7 +237,7 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                                 type="submit"
                                 class="w-full bg-primary text-on-primary py-4 rounded-[12px] font-title-lg text-title-lg font-bold shadow-lg shadow-primary/20 hover:bg-primary-container active:scale-[0.98] transition-all flex items-center justify-center group"
                             >
-                                Send Confirmation
+                                Kirim Konfirmasi
                                 <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">send</span>
                             </button>
                         </div>
@@ -256,8 +256,8 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                 <span class="material-symbols-outlined text-error">verified</span>
             </div>
             <div>
-                <h5 class="font-label-md text-label-md font-bold">Secure Transactions</h5>
-                <p class="text-[11px] text-secondary">All payments are processed through encrypted gateways for your security.</p>
+                <h5 class="font-label-md text-label-md font-bold">Verifikasi Aman</h5>
+                <p class="text-[11px] text-secondary">Semua pembayaran diproses melalui gateway terenkripsi untuk keamanan Anda.</p>
             </div>
         </div>
         <div class="bg-surface-container-lowest p-stack-md rounded-xl border border-outline-variant/20 flex items-start space-x-4">
@@ -265,8 +265,8 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                 <span class="material-symbols-outlined text-primary">schedule</span>
             </div>
             <div>
-                <h5 class="font-label-md text-label-md font-bold">Fast Verification</h5>
-                <p class="text-[11px] text-secondary">Our admin team usually verifies proofs within 24 hours of submission.</p>
+                <h5 class="font-label-md text-label-md font-bold">Verifikasi Cepat</h5>
+                <p class="text-[11px] text-secondary">Tim admin kami biasanya memverifikasi bukti transfer dalam 24 jam setelah pengiriman.</p>
             </div>
         </div>
         <div class="bg-surface-container-lowest p-stack-md rounded-xl border border-outline-variant/20 flex items-start space-x-4">
@@ -274,8 +274,8 @@ Rp {{ number_format($registration->competition->registration_fee, 0, ',', '.') }
                 <span class="material-symbols-outlined text-tertiary-container">contact_support</span>
             </div>
             <div>
-                <h5 class="font-label-md text-label-md font-bold">Need Help?</h5>
-                <p class="text-[11px] text-secondary">Contact our support desk if you encounter any issues during payment.</p>
+                <h5 class="font-label-md text-label-md font-bold">Butuh Bantuan?</h5>
+                <p class="text-[11px] text-secondary">Hubungi layanan dukungan kami jika Anda mengalami masalah selama proses pembayaran.</p>
             </div>
         </div>
     </div>

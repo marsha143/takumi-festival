@@ -11,8 +11,8 @@
                     <span class="material-symbols-outlined" data-icon="school">school</span>
                 </div>
                 <div class="menu-text">
-                    <h1 class="text-title-lg font-title-lg text-primary">Takumi Competition</h1>
-                    <p class="font-label-md text-label-md text-secondary">Participant Portal</p>
+                    <h1 class="text-title-lg font-title-lg text-primary">Takumi Festival</h1>
+                    <p class="font-label-md text-label-md text-secondary">Selamat datang, Takuminasan</p>
                 </div>
             </div>
         </div>
@@ -21,22 +21,17 @@
             <a class="bg-secondary-container text-primary font-bold rounded-lg flex items-center gap-3 px-4 py-3 scale-98 active:scale-95 transition-transform"
                 href="{{ route('participant.dashboard') }}">
                 <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
-                <span class="menu-text font-label-md text-label-md">Dashboard</span>
+                <span class="menu-text font-label-md text-label-md">Dasbor</span>
             </a>
             <a class="text-secondary hover:bg-surface-container-low transition-colors duration-200 flex items-center gap-3 px-4 py-3 rounded-lg"
                 href="{{ route('participant.competitions.index') }}">
                 <span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
-                <span class="menu-text font-label-md text-label-md">Competitions</span>
+                <span class="menu-text font-label-md text-label-md">Daftar Kompetisi</span>
             </a>
             <a class="text-secondary hover:bg-surface-container-low transition-colors duration-200 flex items-center gap-3 px-4 py-3 rounded-lg"
                 href="#">
                 <span class="material-symbols-outlined" data-icon="assignment_ind">assignment_ind</span>
-                <span class="menu-text font-label-md text-label-md">My Registrations</span>
-            </a>
-            <a class="text-secondary hover:bg-surface-container-low transition-colors duration-200 flex items-center gap-3 px-4 py-3 rounded-lg"
-                href="#">
-                <span class="material-symbols-outlined" data-icon="payments">payments</span>
-                <span class="menu-text font-label-md text-label-md">Payments</span>
+                <span class="menu-text font-label-md text-label-md">Riwayat Pendaftaran</span>
             </a>
             <a class="text-secondary hover:bg-surface-container-low transition-colors duration-200 flex items-center gap-3 px-4 py-3 rounded-lg"
                 href="#">

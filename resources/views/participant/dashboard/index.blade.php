@@ -11,11 +11,8 @@
         <div class="flex justify-between items-center mb-1">
             <div>
                 <h2 class="text-4xl font-bold">
-                    Dashboard Overview
+                    Dasbor Peserta
                 </h2>
-                <p class="text-gray-500 mt-2">
-                    Welcome back, Alex. Here is what's happening with your competitions.
-                </p>
             </div>
 
         </div>
@@ -35,21 +32,16 @@
                         <div class="flex justify-between">
 
                             <div class="bg-gray-100 p-3 rounded-lg">
-                                <span class="material-symbols-outlined">
-                                    payments
-                                </span>
+                                <p>
+                                    Pembayaran
+                                </p>
                             </div>
-
-                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">
-                                3 Paid
-                            </span>
-
                         </div>
 
                         <div class="mt-6">
 
                             <p class="uppercase tracking-widest text-gray-400 text-sm">
-                                Payment Status
+                                Status Pembayaran
                             </p>
 
                             <h2 class="text-5xl font-light mt-2">
@@ -75,16 +67,12 @@
                         <div class="mt-6">
 
                             <p class="uppercase tracking-widest text-gray-400 text-sm">
-                                Member ID
+                                ID Member
                             </p>
 
                             <h2 class="text-4xl font-medium mt-2">
                                 #TAK-2024
                             </h2>
-
-                            <p class="text-gray-400">
-                                Verified Student
-                            </p>
 
                         </div>
 
@@ -99,11 +87,11 @@
                     <div class="flex justify-between mb-6">
 
                         <h3 class="text-3xl font-semibold">
-                            Competition Schedule
+                            Jadwal Kompetisi
                         </h3>
 
                         <button class="text-blue-600">
-                            View Calendar
+                            Lihat Jadwal
                         </button>
 
                     </div>
@@ -115,11 +103,11 @@
                             <div class="w-20 text-center">
 
                                 <p class="text-sm font-bold text-gray-500">
-                                    SEP
+                                    JUNI
                                 </p>
 
                                 <p class="text-3xl text-blue-600">
-                                    12
+                                    10
                                 </p>
 
                             </div>
@@ -129,11 +117,11 @@
                             <div class="flex-1">
 
                                 <h4 class="font-bold text-xl">
-                                    Ui/Ux Design Pitch
+                                    Coswalk
                                 </h4>
 
                                 <p class="text-gray-500">
-                                    Virtual Room 04 • 14:00 PM
+                                    Living • 09:00 AM
                                 </p>
 
                             </div>
@@ -145,11 +133,11 @@
                             <div class="w-20 text-center">
 
                                 <p class="text-sm font-bold text-gray-500">
-                                    SEP
+                                    JUNI
                                 </p>
 
                                 <p class="text-3xl">
-                                    15
+                                    10
                                 </p>
 
                             </div>
@@ -159,11 +147,11 @@
                             <div class="flex-1">
 
                                 <h4 class="font-bold text-xl">
-                                    Robotics Hardware Audit
+                                    Nihonggo Shiken
                                 </h4>
 
                                 <p class="text-gray-500">
-                                    Takumi Main Hall • 09:00 AM
+                                    Gedung Takumi • 09:00 AM
                                 </p>
 
                             </div>
@@ -183,12 +171,12 @@
                 <div class="glass-card rounded-2xl shadow-sm p-8 sticky top-24">
 
                     <h3 class="text-3xl font-semibold mb-6">
-                        Registration Progress
+                        Registrasi progres
                     </h3>
 
                     <div class="flex justify-between mb-3">
 
-                        <span>Profile Completion</span>
+                        <span>Pendaftaran profile</span>
 
                         <span class="font-bold text-blue-600">
                             85%
@@ -213,7 +201,7 @@
                             </span>
 
                             <span>
-                                Personal Identity Verified
+                                Indentitas Terverifikasi
                             </span>
 
                         </div>
@@ -225,7 +213,7 @@
                             </span>
 
                             <span>
-                                Student Credentials Approved
+                                Status Terverifikasi
                             </span>
 
                         </div>
@@ -237,7 +225,7 @@
                             </span>
 
                             <span>
-                                Complete Parent Consent Form
+                                data diri belum lengkap
                             </span>
 
                         </div>
@@ -247,7 +235,7 @@
                     <button
                         class="w-full mt-8 border border-blue-600 text-blue-600 py-3 rounded-xl hover:bg-blue-50">
 
-                        Complete Profile
+                        Isi Profilmu Sekarang
 
                     </button>
 
